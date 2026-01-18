@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insula Group: Building a Legacy of Excellence</title>
+  <script src="../cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="../cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <link rel="stylesheet" href="../cdn.jsdelivr.net/npm/swiper%4011/swiper-bundle.min.css" />
+  <link href="../cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="waitlistAssets/css/main-v1.css" />
+
+  <meta name="title" content="Insula Group — Building a Legacy of Excellence" />
+  <meta name="description"
+    content="Insula Inc empowers professionals to acquire, grow, and transform exceptional businesses. From strategic capital infusion in Alberta to premium real estate development, we design the architecture of excellence." />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="index.html" />
+
+  <!-- Language & Robots -->
+  <meta name="robots" content="index, follow" />
+  <meta http-equiv="Content-Language" content="en" />
+
+  <!-- Theme Color -->
+  <meta />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.insulagroup.com/" />
+  <meta property="og:title" content="Insula Group — Building a Legacy of Excellence" />
+  <meta property="og:description"
+    content="Insula Inc empowers professionals to acquire, grow, and transform exceptional businesses. From strategic capital infusion in Alberta to premium real estate development, we design the architecture of excellence." />
+  <meta property="og:image" content="/insula_logos/justlogo.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://www.insulagroup.com/" />
+  <meta name="twitter:title" content="Insula Group — Building a Legacy of Excellence" />
+  <meta name="twitter:description"
+    content="Insula Inc empowers professionals to acquire, grow, and transform exceptional businesses. From strategic capital infusion in Alberta to premium real estate development, we design the architecture of excellence." />
+  <meta name="twitter:image" content="/insula_logos/justlogo.png" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./insula_logos/justlogo.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./insula_logos/justlogo.png" />
+  <link rel="shortcut icon" href="./insula_logos/justlogo.png" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="./insula_logos/justlogo.png" />
+
+  <link rel="icon" type="image/png" sizes="192x192" href="./insula_logos/justlogo.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./insula_logos/justlogo.png" />
+
+  <meta name="msapplication-TileColor" content="#3c2973" />
+  <meta name="theme-color" content="#3c2973" />
+  
+
+
+  <!-- Structured Data (Optional JSON-LD) -->
+  <!-- <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Checkamo",
+  "url": "https://www.checkamo.com",
+  "logo": "https://www.checkamo.com/assets/logo.png",
+  "sameAs": [
+    "https://twitter.com/checkamo",
+    "https://instagram.com/checkamo",
+    "https://linkedin.com/company/checkamo",
+    "https://youtube.com/@checkamo"
+  ],
+  "description": "Checkamo helps users verify people, goods, and services before they pay — avoiding scams in real estate, e-commerce, freelance gigs, companionship services, and more."
+}
+</script> -->
+</head>
+
+<body class="work-sans">
+  <div class="intro" id="intro">
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+
+    <nav>
+      <div class="nav-container">
+        <div class="logo">
+          <img src="./insula_logos/photo_6010421141933067035_x-removebg-preview.png" alt="logo"  style="height: 100px;"/>
+>
+        </div>
+
+        <div class="nav-brand-center">
+          <span>Insula Inc. Group</span>
+        </div>
+
+        <ul class="nav-menu">
+          <li><a href="./contact.html" class="cta-button">Contact Us</a></li>
+        </ul>
+
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-brand-display">
+        <span>Insula Inc. Group</span>
+      </div>
+      <a href="./contact.html" class="mobile-menu-item primary-cta">
+        Contact Us
+        <i class="fas fa-arrow-right" style="margin-left: 10px"></i>
+      </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- Floating Elements -->
+      <div class="floating-element float-1"></div>
+      <div class="floating-element float-2"></div>
+      <div class="floating-element float-3"></div>
+
+      <div class="hero-content">
+
+        <p class="hero-subtitle">
+
+          We are a vertically integrated group operating at the intersection of investment capital, real estate
+          execution, and engineering and supply chain advisory
+        </p>
+
+        <div class="hero-cta-container">
+          <div class="hero-cta">
+            <span>Explore Divisions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <a href="#hit" class="a-none">
+          <i class="fas fa-chevron-down"></i>
+          <div>Scroll to explore</div>
+        </a>
+      </div>
+    </section>
+
+
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="hit">
+
+
+      <div class="industries-section">
+
+        <div class="globe-container">
+          <canvas id="globe-canvas"></canvas>
+          <div class="particles" id="particles"></div>
+
+          <div class="mobile-grid" id="mobile-grid" style="display: none">
+            <!-- Mobile cards will be populated here via js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo-large">
+              <img src="./insula_logos/justlogo.png" alt="Insula Logo" />
+              
+            </div>
+          </div>
+          <div class="ecosystem-nav">
+            <h3>The Ecosystem</h3>
+            <ul class="footer-links">
+              <li><a href="https://properties.insula-inc.com/">Property</a></li>
+              <li><a href="https://capital.insula-inc.com/">Capital</a></li>
+              <li><a href="https://consulting.insula-inc.com/">Consulting</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>© 2025 INSULA INC. All rights reserved.</div>
+          <div style="display: flex; gap: 20px;">
+            <a href="#" style="text-decoration:none; color:inherit;">Privacy Policy</a>
+            <a href="#" style="text-decoration:none; color:inherit;">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- //SWIPERJS SCRIPT CDN -->
+  <script src="../cdn.jsdelivr.net/npm/swiper%4011/swiper-bundle.min.js"></script>
+
+  <script src="waitlistAssets/js/main.js"></script>
+</body>
+
+<!-- Mirrored from www.checkamo.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 22 Dec 2025 15:23:03 GMT -->
+
+</html>
